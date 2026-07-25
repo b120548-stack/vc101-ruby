@@ -1,1431 +1,519 @@
 <!DOCTYPE html>
-<html lang="zh-TW" class="scroll-smooth">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>廖苑孜｜雛燕與異想海生館 - 內容顧問・品牌敘事・網頁設計</title>
-    
-    <!-- 安全的全域 Tailwind 配置：在加載 CDN 之前定義 config 物件，徹底杜絕 ReferenceError -->
-    <script>
-        window.tailwind = {
-            config: {
-                theme: {
-                    extend: {
-                        fontFamily: {
-                            sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
-                            serif: ['Playfair Display', 'serif'],
-                        },
-                        colors: {
-                            brandBlue: '#0D3B36',
-                            brandPurple: '#C89D64',
-                            brandMint: '#668F7A',
-                            darkBlue: '#333333',
-                            warmBeige: '#E8E2D6',
-                            blushRose: '#EBC7C0',
-                            mistGreen: '#A8C1B2',
-                            success: '#2E8745',
-                            info: '#4490E2',
-                            warning: '#F5A623',
-                            error: '#E74C3C',
-                        },
-                        boxShadow: {
-                            'premium': '0 10px 30px -10px rgba(13, 59, 54, 0.15)',
-                            'glow': '0 0 20px rgba(102, 143, 122, 0.3)',
-                            'glass': '0 8px 32px 0 rgba(13, 59, 54, 0.05)',
-                        }
-                    }
-                }
+
+<html class="light" lang="zh-Hant"><head>
+<title>雛燕與異想海生館 | 幫一人公司與小品牌快速整理品牌故事與定位</title>
+<meta name="description" content="幫一人公司與小品牌快速整理品牌故事與定位 可承接任何形式的設計委託，包含品牌logo重塑、網站banner、LINE帳號圖片、IG社群圖文，甚至NFT區塊鏈形象塑造；以視覺設計幫助文字創作者與商家提升行銷效果、吸引讀者。">
+<meta property="og:title" content="雛燕與異想海生館 | 幫一人公司與小品牌快速整理品牌故事與定位">
+<meta property="og:description" content="幫一人公司與小品牌快速整理品牌故事與定位 可承接任何形式的設計委託，包含品牌logo重塑、網站banner、LINE帳號圖片、IG社群圖文，甚至NFT區塊鏈形象塑造；以視覺設計幫助文字創作者與商家提升行銷效果、吸引讀者。">
+<meta property="og:type" content="website">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700;900&amp;family=Hanken+Grotesk:ital,wght@0,400;0,600;1,400&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-fixed-variant": "#004e5d",
+                    "primary-fixed": "#afecff",
+                    "surface-container-lowest": "#ffffff",
+                    "on-secondary-fixed-variant": "#1f4d55",
+                    "primary": "#3D8A9E",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#bae7f1",
+                    "surface-container-highest": "#e7e2db",
+                    "secondary": "#39656d",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "primary-fixed-dim": "#88d1e7",
+                    "tertiary-fixed-dim": "#abcdce",
+                    "on-surface-variant": "#3f484b",
+                    "on-error-container": "#93000a",
+                    "surface-container": "#f2ede7",
+                    "on-secondary-fixed": "#001f24",
+                    "on-primary-fixed": "#001f27",
+                    "tertiary-fixed": "#c7e9ea",
+                    "tertiary-container": "#5a7a7b",
+                    "surface-tint": "#07677b",
+                    "surface-container-high": "#ede7e1",
+                    "surface-dim": "#ded9d3",
+                    "primary-container": "#2f7e92",
+                    "surface-container-low": "#f8f3ec",
+                    "on-tertiary-container": "#f2ffff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed-dim": "#a1ced7",
+                    "outline": "#6f797c",
+                    "surface": "#D8D3CD",
+                    "on-surface": "#1d1b18",
+                    "inverse-primary": "#88d1e7",
+                    "tertiary": "#426163",
+                    "on-tertiary-fixed-variant": "#2c4c4d",
+                    "surface-bright": "#fef8f2",
+                    "inverse-on-surface": "#f5f0ea",
+                    "on-tertiary-fixed": "#002021",
+                    "background": "#D8D3CD",
+                    "secondary-fixed": "#bdeaf4",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#32302c",
+                    "on-primary-container": "#f9fdff",
+                    "surface-variant": "#e7e2db",
+                    "on-background": "#1d1b18",
+                    "on-secondary-container": "#3e6971",
+                    "outline-variant": "#bec8cc",
+                    "on-primary": "#ffffff",
+                    "paper-bg": "#D8D3CD",
+                    "ink-black": "#1d1b18",
+                    "signature-accent": "#3D8A9E"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter-grid": "2rem",
+                    "section-gap": "8rem",
+                    "offset-shift": "1.5rem",
+                    "margin-edge": "5vw"
+            },
+            "fontFamily": {
+                    "label-uppercase": ["JetBrains Mono", "monospace"],
+                    "body-lg": ["Hanken Grotesk", "sans-serif"],
+                    "display-hero-mobile": ["Noto Serif TC", "serif"],
+                    "headline-lg": ["Noto Serif TC", "serif"],
+                    "headline-md": ["Noto Serif TC", "serif"],
+                    "caption-offset": ["JetBrains Mono", "monospace"],
+                    "body-md": ["Hanken Grotesk", "sans-serif"],
+                    "display-hero": ["Noto Serif TC", "serif"]
+            },
+            "fontSize": {
+                    "label-uppercase": ["12px", { "lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                    "body-lg": ["18px", { "lineHeight": "1.7", "fontWeight": "400" }],
+                    "display-hero-mobile": ["36px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                    "headline-lg": ["40px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                    "headline-md": ["28px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                    "caption-offset": ["13px", { "lineHeight": "1.5", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                    "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                    "display-hero": ["64px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }]
             }
-        };
+          },
+        },
+      }
     </script>
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter (英文) & Noto Sans TC (中文) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+TC:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
-    <!-- FontAwesome for Premium Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    },
-                    colors: {
-                        brandBlue: '#0D3B36',
-                        brandPurple: '#C89D64',
-                        brandMint: '#668F7A',
-                        darkBlue: '#333333',
-                        warmBeige: '#E8E2D6',
-                        blushRose: '#EBC7C0',
-                        mistGreen: '#A8C1B2',
-                        success: '#2E8745',
-                        info: '#4490E2',
-                        warning: '#F5A623',
-                        error: '#E74C3C',
-                    },
-                    boxShadow: {
-                        'premium': '0 10px 30px -10px rgba(13, 59, 54, 0.15)',
-                        'glow': '0 0 20px rgba(102, 143, 122, 0.3)',
-                        'glass': '0 8px 32px 0 rgba(13, 59, 54, 0.05)',
-                    }
-                }
-            }
+<style>
+        body {
+            background-color: #D8D3CD;
+            color: #1d1b18;
+            overflow-x: hidden;
         }
-    </script>
-    <style>
-        /* Custom Smooth Scroll offset */
-        html {
-            scroll-padding-top: 80px;
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
         }
-        /* Custom Glowing Background Grid */
-        .white-grid-bg {
-            background-image: 
-                linear-gradient(rgba(13, 59, 54, 0.04) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(13, 59, 54, 0.04) 1px, transparent 1px);
-            background-size: 50px 50px;
+        .btn-editorial {
+            position: relative;
+            padding: 1rem 2rem;
+            border: 1px solid #1d1b18;
+            background: transparent;
+            font-family: 'JetBrains Mono', monospace;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: all 0.3s ease;
         }
-        /* Glassmorphism definition */
-        .glass-panel {
-            background: rgba(255, 255, 255, 0.65);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(255, 255, 255, 0.5);
+        .btn-editorial::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 8px;
+            height: 8px;
+            background-color: #3D8A9E;
         }
-        .glass-panel-dark {
-            background: rgba(15, 23, 42, 0.03);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid rgba(255, 255, 255, 0.3);
+        .btn-editorial:hover {
+            background-color: #1d1b18;
+            color: #D8D3CD;
         }
-        /* Reveal animation styling */
-        .reveal {
-            opacity: 0;
-            transform: translateY(24px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        .editorial-rule {
+            height: 1px;
+            background-color: #1d1b18;
+            width: 100%;
+            margin: 2rem 0;
         }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
+        .asymmetric-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 2rem;
         }
-        /* Dot breathing animation */
-        @keyframes pulse-slow {
-            0%, 100% { opacity: 0.3; transform: scale(1); }
-            50% { opacity: 0.8; transform: scale(1.1); }
-        }
-        .pulse-slow {
-            animation: pulse-slow 6s infinite;
+        .signature-mark {
+            display: inline-block;
+            width: 4px;
+            height: 24px;
+            background-color: #3D8A9E;
+            vertical-align: middle;
+            margin-right: 0.5rem;
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans relative overflow-x-hidden selection:bg-brandBlue/10 selection:text-brandBlue">
-
-    <!-- Interactive Background Canvas for floating light-tech particles -->
-    <canvas id="techCanvas" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
-
-    <!-- Faint gradient overlay behind everything -->
-    <div class="fixed inset-0 w-full h-full pointer-events-none z-0 overflow-hidden">
-        <div class="absolute top-[-10%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-brandBlue/5 filter blur-[120px] pulse-slow"></div>
-        <div class="absolute bottom-[20%] left-[-10%] w-[60vw] h-[60vw] rounded-full bg-brandPurple/5 filter blur-[150px] pulse-slow" style="animation-delay: 2s;"></div>
-        <div class="absolute top-[40%] right-[20%] w-[40vw] h-[40vw] rounded-full bg-brandMint/3 filter blur-[100px] pulse-slow" style="animation-delay: 4s;"></div>
-    </div>
-
-    <!-- Floating Header -->
-    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-300 glass-panel border-b border-slate-100/60" id="mainHeader">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <!-- Brand Logo -->
-            <a href="#home" class="flex items-center space-x-3 group">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brandBlue via-brandPurple to-brandMint p-[2px] shadow-sm group-hover:shadow-md transition-all duration-300">
-                    <div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center">
-                        <span class="font-bold bg-gradient-to-r from-brandBlue to-brandPurple bg-clip-text text-transparent font-serif text-lg">Y</span>
-                    </div>
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-bold tracking-wider text-slate-800 group-hover:text-brandBlue transition-colors duration-300">廖苑孜</span>
-                    <span class="text-[10px] text-slate-400 font-medium tracking-widest uppercase">雛燕與異想海生館</span>
-                </div>
-            </a>
-
-            <!-- Desktop Navigation -->
-            <nav class="hidden md:flex items-center space-x-8">
-                <a href="#home" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">首頁</a>
-                <a href="#about" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">關於廖苑孜</a>
-                <a href="#services" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">顧問核心</a>
-                <a href="#copywriting" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">文案企劃</a>
-                <a href="#webdesign" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">網頁設計</a>
-                <a href="#portfolio" class="text-sm font-medium text-slate-600 hover:text-brandBlue transition-colors duration-200">實戰案例</a>
-            </nav>
-
-            <!-- CTA Header Button -->
-            <div class="hidden md:flex items-center">
-                <a href="#consultation" class="relative group px-5 py-2.5 rounded-xl border border-brandBlue/30 text-slate-700 bg-white/40 backdrop-blur-sm hover:border-brandMint hover:bg-white/80 transition-all duration-300 shadow-sm hover:shadow-glow flex items-center space-x-2">
-                    <span class="w-2 h-2 rounded-full bg-brandBlue group-hover:bg-brandMint animate-pulse"></span>
-                    <span class="text-sm font-medium transition-colors duration-300 group-hover:text-brandMint" id="headerBtnText">與雛燕諮詢</span>
-                </a>
-            </div>
-
-            <!-- Mobile Menu Toggle Button -->
-            <button class="md:hidden flex items-center focus:outline-none" id="mobileMenuBtn" aria-label="Toggle Menu">
-                <div class="space-y-1.5 cursor-pointer">
-                    <span class="block w-6 h-0.5 bg-slate-600 transition-transform duration-300" id="bar1"></span>
-                    <span class="block w-6 h-0.5 bg-slate-600 transition-opacity duration-300" id="bar2"></span>
-                    <span class="block w-6 h-0.5 bg-slate-600 transition-transform duration-300" id="bar3"></span>
-                </div>
-            </button>
-        </div>
-
-        <!-- Mobile Drawer Menu -->
-        <div class="hidden md:hidden glass-panel border-t border-slate-100/60 absolute w-full top-20 left-0 py-6 px-6 transition-all duration-300" id="mobileDrawer">
-            <nav class="flex flex-col space-y-4">
-                <a href="#home" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">首頁</a>
-                <a href="#about" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">關於廖苑孜</a>
-                <a href="#services" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">顧問核心</a>
-                <a href="#copywriting" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">文案企劃</a>
-                <a href="#webdesign" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">網頁設計</a>
-                <a href="#portfolio" class="mobile-link text-base font-medium text-slate-600 hover:text-brandBlue">實戰案例</a>
-                <a href="#consultation" class="mobile-link inline-flex items-center justify-center space-x-2 px-5 py-3 rounded-xl bg-gradient-to-r from-brandBlue to-brandPurple text-white font-medium text-center shadow-md">
-                    <span>立即預約諮詢</span>
-                </a>
-            </nav>
-        </div>
-    </header>
-
-    <!-- HERO SECTION -->
-    <section id="home" class="relative min-h-screen flex items-center pt-28 pb-16 overflow-hidden white-grid-bg">
-        <!-- Interactive ambient glow lights -->
-        <div class="absolute top-[20%] left-[10%] w-[350px] h-[350px] bg-brandBlue/5 rounded-full filter blur-[80px]"></div>
-        <div class="absolute bottom-[10%] right-[15%] w-[400px] h-[400px] bg-brandPurple/5 rounded-full filter blur-[100px]"></div>
-
-        <div class="max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-            
-            <!-- Hero Texts -->
-            <div class="lg:col-span-7 flex flex-col justify-center space-y-8">
-                <!-- Status tag -->
-                <div class="inline-flex items-center space-x-2 bg-white/85 border border-slate-100 shadow-sm py-1.5 px-3.5 rounded-full w-fit self-start">
-                    <span class="flex h-2.5 w-2.5 relative">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brandMint opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brandMint"></span>
-                    </span>
-                    <span class="text-xs font-semibold text-slate-600 tracking-wider">Liao Yuan-zi | Brand Narrative Consultant</span>
-                </div>
-
-                <!-- Main dynamic typing header -->
-                <div class="space-y-4">
-                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-800 tracking-tight leading-tight">
-                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-brandBlue to-brandPurple font-serif py-1 italic">雛燕與異想海生館</span>
-                        <span class="block relative min-h-[1.5em] lg:min-h-[1.2em]">
-                            <span id="typingTarget" class="bg-gradient-to-r from-slate-800 to-slate-900 bg-clip-text text-transparent"></span>
-                            <span class="animate-pulse text-brandBlue" id="cursor">|</span>
-                        </span>
-                    </h1>
-                    <p class="text-lg sm:text-xl text-slate-500 font-normal leading-relaxed max-w-xl">
-                        一人公司與小品牌的說書人，幫一人公司與小品牌快速整理品牌故事與定位。
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<nav class="w-full sticky top-0 z-50 bg-paper-bg border-b border-on-surface transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center w-full px-margin-edge py-6 max-w-[1440px] mx-auto">
+<a class="font-headline-md text-headline-md font-bold text-ink-black" href="index.html">雛燕與異想海生館</a>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-label-uppercase text-label-uppercase text-signature-accent border-b-2 border-signature-accent pb-1" href="index.html">About</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface hover:text-signature-accent transition-colors" href="services.html">Services</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface hover:text-signature-accent transition-colors" href="portfolio.html">Portfolio</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface hover:text-signature-accent transition-colors" href="process.html">Process</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface hover:text-signature-accent transition-colors" href="faq.html">FAQ</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface hover:text-signature-accent transition-colors" href="contact.html">Contact</a>
+<a class="btn-editorial ml-4" href="https://docs.google.com/forms/d/e/1FAIpQLSfXkyExhApQn1zafD82fyBQu9o86p6izjICgKeZv-VLnT17Ew/viewform?usp=header" target="_blank">Get Started</a>
+</div>
+<button class="md:hidden text-ink-black">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center px-margin-edge pt-20 overflow-hidden" data-ch-section="hero">
+<div class="asymmetric-grid w-full max-w-[1440px] mx-auto relative z-10">
+<div class="col-span-12 md:col-span-8">
+<div class="mb-6 flex items-center gap-2">
+<span class="font-label-uppercase text-label-uppercase text-signature-accent">BRAND ADVISORY</span>
+<div class="h-[1px] w-12 bg-signature-accent"></div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center gap-8 mb-8"><h1 class="font-display-hero text-display-hero-mobile md:text-display-hero text-ink-black leading-tight">幫一人公司與小品牌<br/>快速整理品牌故事與定位</h1><div class="w-32 h-32 md:w-48 md:h-48 flex-shrink-0 rounded-full overflow-hidden border border-ink-black/10"><img alt="雛燕與異想海生館 Logo" class="w-full h-full object-cover" src="https://ifreeaprogram.com/api/assets/file/79fbd376-ef9c-48e4-959a-8cf750493756"/></div></div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-12">
+                        讓你有可以專注經營自我、展示作品的平台，不用再花費大量的時間整理作品、製作簡報，更有時間去思考設計事業。
                     </p>
-                </div>
-
-                <!-- Interactive Hero CTA Button -->
-                <div class="flex flex-col sm:flex-row items-stretch sm:items-center space-y-4 sm:space-y-0 sm:space-x-4">
-                    <a href="#consultation" 
-                       id="heroCTA"
-                       class="relative flex items-center justify-center space-x-2 px-8 py-4 rounded-xl border-2 border-brandBlue/40 text-brandBlue font-semibold tracking-wider bg-white/60 backdrop-blur-md shadow-premium hover:shadow-glow hover:bg-brandMint/10 hover:border-brandMint hover:text-brandMint transition-all duration-300 text-center select-none"
-                       onmouseenter="onHeroHover(true)"
-                       onmouseleave="onHeroHover(false)">
-                        <span id="heroCTAText">與雛燕諮詢</span>
-                        <i class="fa-solid fa-arrow-right text-xs transition-transform duration-300" id="heroCTAIcon"></i>
+<a class="btn-editorial text-lg inline-block" href="https://docs.google.com/forms/d/e/1FAIpQLSfXkyExhApQn1zafD82fyBQu9o86p6izjICgKeZv-VLnT17Ew/viewform?usp=header" target="_blank">
+                        開始諮詢
                     </a>
-                    <a href="#about" class="inline-flex items-center justify-center px-6 py-4 text-slate-500 hover:text-slate-800 font-medium transition-colors duration-200 group">
-                        <span>探索廖苑孜的宇宙</span>
-                        <i class="fa-solid fa-chevron-down ml-2 text-xs transition-transform duration-300 group-hover:translate-y-1"></i>
-                    </a>
-                </div>
-
-                <!-- Brand Highlights -->
-                <div class="grid grid-cols-3 gap-6 pt-6 border-t border-slate-100/80 max-w-md">
-                    <div>
-                        <div class="text-2xl font-bold text-slate-800">6年+</div>
-                        <div class="text-xs text-slate-400 mt-1">品牌文案經驗</div>
-                    </div>
-                    <div>
-                        <div class="text-2xl font-bold text-slate-800">50+</div>
-                        <div class="text-xs text-slate-400 mt-1">深度合作案例</div>
-                    </div>
-                    <div>
-                        <div class="text-2xl font-bold text-slate-800">100%</div>
-                        <div class="text-xs text-slate-400 mt-1">客製核心定位</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Hero Stunning Interactive Graphics -->
-            <div class="lg:col-span-5 flex justify-center items-center">
-                <div class="relative w-full max-w-[420px] aspect-square flex items-center justify-center">
-                    <!-- Tech Ring / Glowing Elements -->
-                    <div class="absolute inset-0 border border-slate-100 rounded-full animate-[spin_40s_linear_infinite]"></div>
-                    <div class="absolute inset-8 border border-slate-200/60 rounded-full border-dashed animate-[spin_20s_linear_infinite]"></div>
-                    <div class="absolute inset-16 border-2 border-brandBlue/10 rounded-full animate-[spin_10s_linear_infinite]"></div>
-                    
-                    <!-- Decorative floating neon dots -->
-                    <div class="absolute top-5 left-10 w-3 h-3 rounded-full bg-brandBlue animate-bounce"></div>
-                    <div class="absolute bottom-12 right-6 w-2.5 h-2.5 rounded-full bg-brandPurple animate-pulse"></div>
-                    <div class="absolute top-1/2 left-4 w-2 h-2 rounded-full bg-brandMint"></div>
-
-                    <!-- Main Premium Glassmorphic Card -->
-                    <div class="glass-panel w-72 h-72 rounded-3xl p-6 flex flex-col justify-between shadow-2xl shadow-brandBlue/5 border border-white relative overflow-hidden group hover:scale-105 transition-transform duration-500">
-                        <div class="absolute -top-12 -right-12 w-32 h-32 bg-brandBlue/5 rounded-full filter blur-xl group-hover:bg-brandPurple/10 transition-colors duration-500"></div>
-                        
-                        <div class="flex justify-between items-start">
-                            <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-brandBlue/10 to-brandPurple/10 flex items-center justify-center">
-                                <i class="fa-solid fa-wand-magic-sparkles bg-gradient-to-tr from-brandBlue to-brandPurple bg-clip-text text-transparent text-lg"></i>
-                            </div>
-                            <span class="text-[10px] bg-slate-100 text-slate-500 px-2.5 py-1 rounded-full font-semibold tracking-wider uppercase">System Active</span>
-                        </div>
-                        
-                        <!-- Mini Aquarium Concept Graphic -->
-                        <div class="my-auto py-4">
-                            <div class="text-xs font-semibold text-brandBlue tracking-wider mb-1 uppercase">Brand Aquarium Concept</div>
-                            <div class="text-lg font-bold text-slate-800 font-serif mb-2">讓品牌的聲音如游魚般，優雅、自由、充滿生命力。</div>
-                            <div class="space-y-1.5">
-                                <div class="w-full bg-slate-100 h-1.5 rounded-full overflow-hidden">
-                                    <div class="bg-gradient-to-r from-brandBlue to-brandPurple h-full rounded-full w-[85%]"></div>
-                                </div>
-                                <div class="flex justify-between text-[9px] text-slate-400">
-                                    <span>感性敘事系統</span>
-                                    <span>85% Core</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Mini Footer on Card -->
-                        <div class="flex items-center justify-between pt-4 border-t border-slate-100/80">
-                            <span class="text-[10px] text-slate-400">雛燕與異想海生館</span>
-                            <div class="flex space-x-1">
-                                <span class="w-1.5 h-1.5 rounded-full bg-brandBlue"></span>
-                                <span class="w-1.5 h-1.5 rounded-full bg-brandPurple"></span>
-                                <span class="w-1.5 h-1.5 rounded-full bg-brandMint"></span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ABOUT SECTION -->
-    <section id="about" class="py-24 relative overflow-hidden bg-white">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <!-- Section Header -->
-            <div class="max-w-3xl mb-16 reveal">
-                <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">About Creator</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-slate-800 mt-2 mb-4 tracking-tight">
-                    廖苑孜 ｜ <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandBlue to-brandPurple">不只是文字，而是與人產生連結的開始</span>
-                </h2>
-                <div class="w-20 h-1 bg-gradient-to-r from-brandBlue to-brandPurple rounded-full"></div>
-            </div>
-
-            <!-- Main Layout Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Left: Aesthetic Portrait Mockup & Floating Cards -->
-                <div class="lg:col-span-5 relative flex justify-center reveal">
-                    <!-- Background aura -->
-                    <div class="absolute -inset-4 bg-gradient-to-tr from-brandBlue/5 via-brandPurple/5 to-brandMint/5 rounded-3xl filter blur-xl"></div>
-                    
-                    <!-- Main Frame -->
-                    <div class="relative w-full max-w-[360px] aspect-[4/5] bg-slate-50 border border-slate-100 rounded-2xl overflow-hidden shadow-xl p-4 flex flex-col justify-between">
-                        <!-- Design details simulating camera viewfinder / tech layout -->
-                        <div class="flex justify-between text-[10px] text-slate-400 font-mono">
-                            <span>FOCUS // NARRATIVE</span>
-                            <span>SYS_0626</span>
-                        </div>
-                        
-                        <!-- Portrait Visual Placeholder with gorgeous gradients -->
-                        <div class="w-full flex-grow my-4 rounded-xl bg-gradient-to-b from-slate-100 via-slate-50 to-white flex flex-col items-center justify-center p-6 text-center border border-slate-200/40 relative overflow-hidden group">
-                            <div class="absolute inset-0 bg-grid-slate-100 [mask-image:linear-gradient(0deg,white,transparent)] pointer-events-none"></div>
-                            
-                            <!-- Premium Silhouette Icon / Abstract Symbol -->
-                            <div class="w-24 h-24 rounded-full bg-white shadow-md border border-slate-100 flex items-center justify-center relative z-10 mb-4 group-hover:scale-105 transition-transform duration-500">
-                                <i class="fa-solid fa-feather-pointed text-3xl text-brandBlue"></i>
-                            </div>
-                            
-                            <!-- Metadata -->
-                            <h3 class="text-lg font-bold text-slate-700 relative z-10">廖苑孜</h3>
-                            <p class="text-xs text-brandBlue font-medium tracking-wide mt-1 relative z-10">文案企劃主理人 & 內容顧問</p>
-                            
-                            <!-- Elegant overlay quote -->
-                            <p class="text-xs text-slate-400 mt-4 max-w-[200px] italic leading-relaxed relative z-10">
-                                「陪伴每個品牌找到屬於自己的聲音，讓文字真正成為力量。」
+</div>
+<div class="hidden md:block col-start-10 col-end-13 self-end mb-12">
+<p class="font-caption-offset text-caption-offset text-on-surface-variant border-l border-ink-black pl-4">
+                        建立個人品牌的權威感，<br/>從釐切核心故事開始。<br/>
+<span class="text-ink-black font-bold">2024 Editorial Portfolio</span>
+</p>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="px-margin-edge py-section-gap" data-ch-section="about">
+<div class="asymmetric-grid max-w-[1440px] mx-auto">
+<div class="col-span-12 md:col-span-4 md:sticky md:top-32 h-fit">
+<h2 class="font-headline-lg text-headline-lg text-ink-black mb-4">關於</h2>
+<div class="signature-mark"></div>
+<span class="font-label-uppercase text-label-uppercase">Philosophy</span>
+</div>
+<div class="col-span-12 md:col-span-7 md:col-start-6">
+<div class="editorial-rule"></div>
+<p class="font-body-lg text-body-lg text-ink-black mb-8 leading-relaxed">在數位時代，每個創作者都是一個獨立的媒體。我希望來到這裡的人，都能感受到如海生館般沁涼療癒的氛圍。</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-12 leading-relaxed">「雛燕與異想海生館」源自童年暑假的溫暖回憶。我將這份治癒感帶入商業寫作，希望能像海水般柔和地包容需求，同時用一點點「異想天開」的任性，打破既定的框架。我深信，只有先大膽地發散、深度地思考，才能在重重的限制中，為您鋪陳出最有生命力的品牌故事。我的使命是協助創作者在紛擾的商海中抽絲剝繭，建立具商業價值且富有溫度的品牌定位。</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 mt-16">
+<div class="border border-ink-black p-8 relative">
+<span class="font-label-uppercase text-label-uppercase text-on-surface-variant mb-4 block">01 / Curated Identity</span>
+<h3 class="font-headline-md text-headline-md mb-4">精煉品牌識別</h3>
+<p class="text-on-surface-variant">我們不只是做視覺，我們是做靈魂。透過深度訪談，挖掘出你最獨特的競爭優勢。</p>
+</div>
+<div class="border border-ink-black p-8 relative">
+<span class="font-label-uppercase text-label-uppercase text-on-surface-variant mb-4 block">02 / Strategic Story</span>
+<h3 class="font-headline-md text-headline-md mb-4">策略性敘事</h3>
+<p class="text-on-surface-variant">將零散的作品集轉化為具備說服力的品牌故事，讓客戶一眼看見你的專業與高度。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-primary-container text-paper-bg py-section-gap px-margin-edge" data-ch-section="services">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-24 border-b border-paper-bg pb-8">
+<h2 class="font-display-hero text-display-hero-mobile md:text-display-hero">服務內容</h2>
+<p class="font-label-uppercase text-label-uppercase text-secondary-fixed-dim mb-2">Our Expertise</p>
+</div>
+<div class="space-y-32">
+<!-- Service 1 -->
+<div class="asymmetric-grid">
+<div class="col-span-12 md:col-span-6">
+<div class="relative overflow-hidden aspect-video group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A cinematic, high-contrast black and white photograph of a minimalist workspace with a single designer's notebook and a sharp fountain pen. The lighting is dramatic, casting long shadows. The style is reminiscent of high-end editorial magazines with a focus on precision and focused creativity." src="https://ifreeaprogram.com/api/assets/file/3d70dd50-1fd8-40e7-bade-e3a8e074c45f"/>
+<div class="absolute top-4 right-4 bg-signature-accent px-4 py-1 font-label-uppercase text-label-uppercase text-paper-bg">Core</div>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 md:col-start-8 flex flex-col justify-center">
+<h3 class="font-headline-lg text-headline-lg mb-6 text-white">品牌故事敘事 (Storytelling)</h3>
+<p class="font-body-lg text-body-lg mb-8 opacity-80 text-white">
+                                從零開始建構你的品牌論點。我們協助你整理過去的專案，萃取核心精神，並將其轉化為易於傳播、具備權威感的品牌宣言。
                             </p>
-                        </div>
-                        
-                        <div class="flex justify-between items-center text-[10px] text-slate-400 font-mono">
-                            <span>CORE: GENTLE & STRATEGIC</span>
-                            <span>ACTIVE 100%</span>
-                        </div>
-                    </div>
-
-                    <!-- Floating Metadata Cards around the frame -->
-                    <div class="absolute -top-6 -right-6 glass-panel p-4 rounded-xl shadow-lg border border-white/60 flex items-center space-x-3 max-w-[180px] hover:translate-y-[-4px] transition-transform duration-300">
-                        <div class="w-8 h-8 rounded-lg bg-brandBlue/10 flex items-center justify-center text-brandBlue">
-                            <i class="fa-solid fa-brain text-sm"></i>
-                        </div>
-                        <div class="flex flex-col">
-                            <span class="text-xs font-bold text-slate-800">理性邏輯梳理</span>
-                            <span class="text-[9px] text-slate-400">幫助釐清定位</span>
-                        </div>
-                    </div>
-
-                    <div class="absolute -bottom-6 -left-6 glass-panel p-4 rounded-xl shadow-lg border border-white/60 flex items-center space-x-3 max-w-[180px] hover:translate-y-[4px] transition-transform duration-300">
-                        <div class="w-8 h-8 rounded-lg bg-brandPurple/10 flex items-center justify-center text-brandPurple">
-                            <i class="fa-solid fa-heart-pulse text-sm"></i>
-                        </div>
-                        <div class="flex flex-col">
-                            <span class="text-xs font-bold text-slate-800">感性溫度包裝</span>
-                            <span class="text-[9px] text-slate-400">觸碰心靈最深處</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Comprehensive narrative biography -->
-                <div class="lg:col-span-7 space-y-6 reveal">
-                    <p class="text-lg text-slate-600 leading-relaxed font-normal">
-                        現為<span class="font-bold text-slate-800">「雛燕與異想海生館」</span>文案企劃主理人，擁有 <span class="font-bold text-brandBlue border-b-2 border-brandBlue/20 pb-0.5">6 年內容企劃與品牌文字經驗</span>，長期專注於品牌敘事、社群內容與企劃整合。擅長從品牌核心價值出發，將抽象理念轉化為具溫度與辨識度的文字語言，協助品牌建立更清晰且具有情感連結的對外形象。
-                    </p>
-                    
-                    <p class="text-base text-slate-500 leading-relaxed">
-                        過去曾參與<span class="font-semibold text-slate-700">「MYFEEL 品感覺」</span>SEO 內容撰寫、<span class="font-semibold text-slate-700">「莎文主藝」</span>文案企劃合作、<span class="font-semibold text-slate-700">「不負責爆報」</span>影音腳本製作，以及<span class="font-semibold text-slate-700">「文案人聊文案事」</span>社群內容企劃等專案。同時，也曾擔任<span class="font-semibold text-slate-700">「新北市教育局 2021 新世代青年城市論壇」</span>活動志工小編，累積了豐富的跨平台、多形式實戰經驗。
-                    </p>
-
-                    <p class="text-base text-slate-500 leading-relaxed">
-                        除了商業文案領域，她也持續投入影像故事與敘事創作學習，曾完成高雄市文化局<span class="font-semibold text-slate-700">「南方編劇培育工作坊」</span>等核心培訓。在策略與感性的平衡點上，廖苑孜陪伴每一個尋找自我的品牌，讓文字不單只是資訊，而是連結與共鳴的開端。
-                    </p>
-
-                    <!-- Quote Block -->
-                    <div class="border-l-4 border-brandPurple bg-slate-50 p-5 rounded-r-xl">
-                        <p class="text-sm font-medium text-slate-600 italic">
-                            「好的品牌不只是被看見，而是能被記住、被理解。我的角色不是單純寫寫文案，而是協助你建立一套能持續成長、持續被信任、持續被記住的表達能力。」
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- SERVICES & CORE VALUES -->
-    <section id="services" class="py-24 relative overflow-hidden bg-slate-50/60 white-grid-bg">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <!-- Section Header -->
-            <div class="max-w-3xl mb-16 text-center mx-auto reveal">
-                <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">Consultant Value</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-slate-800 mt-2 mb-4 tracking-tight">
-                    內容顧問的核心價值主張
-                </h2>
-                <p class="text-base text-slate-500 max-w-xl mx-auto">
-                    廖苑孜專注於協助品牌從「想被看見」走向「真正被理解」，在感性敘事中注入理性策略。
-                </p>
-                <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandPurple rounded-full mx-auto mt-4"></div>
-            </div>
-
-            <!-- Intro Value Pitch Card -->
-            <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-white/80 shadow-premium max-w-4xl mx-auto mb-16 reveal">
-                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-                    <div class="space-y-3">
-                        <h3 class="text-xl font-bold text-slate-800">不只完成交付物，更重塑內容體系</h3>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            廖苑孜協助品牌從文字、視覺到整體溝通體驗建立一致性。除了提供單次文案產出，更重視品牌長期經營中的內容架構與訊息整合，讓每一次發聲都能精準地觸及目標受眾，建立起深層的品牌忠誠度與核心價值感。
-                        </p>
-                    </div>
-                    <div class="flex-shrink-0">
-                        <span class="inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold bg-brandBlue/10 text-brandBlue border border-brandBlue/20">
-                            長效策略支援
-                        </span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Services Grid Cards (6 Cards) -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Service 1: 文案企劃 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandBlue/10 text-brandBlue flex items-center justify-center mb-6 group-hover:bg-brandBlue group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-pen-nib text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">文案企劃</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_WRITING_SERVICE</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            將抽象理念轉化為溫暖、具備高度辨識度的文字語言，打通品牌與受眾之間的隔閡。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandBlue font-medium">
-                        <span>品牌故事・產品論述</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-                <!-- Service 2: 內容策略 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandPurple/10 text-brandPurple flex items-center justify-center mb-6 group-hover:bg-brandPurple group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-compass text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">內容策略</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_CONTENT_STRATEGY</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            為品牌制定一致性的內容語調，梳理品牌調性，規劃能長期發展的內容經營地圖。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandPurple font-medium">
-                        <span>品牌語調・框架梳理</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-                <!-- Service 3: SEO 內容撰寫 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandMint/10 text-brandMint flex items-center justify-center mb-6 group-hover:bg-brandMint group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-magnifying-glass-chart text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">SEO 內容</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_SEO_OPTIMIZATION</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            精準關鍵字佈局，以高品質的深度文章帶來有機搜尋流量，讓有價值的觀點持續被看見。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandMint font-medium">
-                        <span>長尾關鍵字・知識佈局</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-                <!-- Service 4: 影音腳本 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandBlue/10 text-brandBlue flex items-center justify-center mb-6 group-hover:bg-brandBlue group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-clapperboard text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">影音腳本</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_VIDEO_SCRIPTING</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            擅長影音節奏掌握、情緒鋪陳。撰寫高留存率、故事感與邏輯兼顧的短影音或形象片腳本。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandBlue font-medium">
-                        <span>腳本大綱・分鏡企劃</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-                <!-- Service 5: 網頁設計與建置 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandPurple/10 text-brandPurple flex items-center justify-center mb-6 group-hover:bg-brandPurple group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-laptop-code text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">網頁設計與建置</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_WEB_DESIGN</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            不僅在乎視覺與程式，更將品牌敘事融於網站體驗中，為個人品牌建立頂級數位形象。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandPurple font-medium">
-                        <span>單頁式形象站・互動體驗</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-                <!-- Service 6: 品牌與活動企劃 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-12 h-12 rounded-xl bg-brandMint/10 text-brandMint flex items-center justify-center mb-6 group-hover:bg-brandMint group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-comments-dollar text-lg"></i>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">品牌企劃／活動規劃</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SYS_BRAND_PLANNING</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            提供線上工作坊及活動企劃，透過深度對話、共創形式，協助創作者與中小型團隊釐清前行方向。
-                        </p>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center text-xs text-brandMint font-medium">
-                        <span>工作坊設計・策展整合</span>
-                        <i class="fa-solid fa-chevron-right text-[10px] group-hover:translate-x-1 transition-transform"></i>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- COPYWRITING FOCUS ZONE -->
-    <section id="copywriting" class="py-24 relative overflow-hidden bg-white">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Left Details -->
-                <div class="lg:col-span-6 space-y-6 reveal">
-                    <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">Deep Dive Copywriting</span>
-                    <h2 class="text-3xl sm:text-4xl font-black text-slate-800 tracking-tight">
-                        讓文案成為品牌的 <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brandBlue to-brandPurple">專屬魔法防線</span>
-                    </h2>
-                    <p class="text-base text-slate-500 leading-relaxed">
-                        在數位汪洋中，多數文字隨生隨滅。廖苑孜的文案企劃不隨波逐流，我們關注的是「如何建立品牌長期的表達系統」。我們在寫作時，不僅思考「文字是否通順」，更著重在：
-                    </p>
-                    
-                    <!-- Strategic Steps -->
-                    <div class="space-y-4 pt-4">
-                        <div class="flex items-start space-x-3">
-                            <div class="w-6 h-6 rounded-full bg-brandBlue/10 flex items-center justify-center text-brandBlue text-xs font-bold mt-1">1</div>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-800">解構底層邏輯</h4>
-                                <p class="text-xs text-slate-400 mt-0.5">挖掘核心產品背後的痛點，用同理心與邏輯重新整理成品牌故事。</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start space-x-3">
-                            <div class="w-6 h-6 rounded-full bg-brandPurple/10 flex items-center justify-center text-brandPurple text-xs font-bold mt-1">2</div>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-800">建立統一語音標誌（Tone of Voice）</h4>
-                                <p class="text-xs text-slate-400 mt-0.5">不論是官方網站、社群行銷或廣告腳本，都保有同一個「人的氣息」。</p>
-                            </div>
-                        </div>
-                        <div class="flex items-start space-x-3">
-                            <div class="w-6 h-6 rounded-full bg-brandMint/10 flex items-center justify-center text-brandMint text-xs font-bold mt-1">3</div>
-                            <div>
-                                <h4 class="text-sm font-bold text-slate-800">兼具搜尋SEO與情緒價值</h4>
-                                <p class="text-xs text-slate-400 mt-0.5">不僅讓搜尋引擎喜歡，更讓真正點進網頁的人感同身受、流連忘返。</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Premium Visual Mockup (Interactive Copywriting Concept) -->
-                <div class="lg:col-span-6 flex justify-center reveal">
-                    <div class="relative w-full max-w-[480px] bg-slate-50 border border-slate-200/50 rounded-2xl p-6 sm:p-8 shadow-xl">
-                        <!-- Top header of the concept panel -->
-                        <div class="flex justify-between items-center border-b border-slate-100 pb-4 mb-6">
-                            <div class="flex items-center space-x-2">
-                                <span class="w-3 h-3 rounded-full bg-red-400"></span>
-                                <span class="w-3 h-3 rounded-full bg-yellow-400"></span>
-                                <span class="w-3 h-3 rounded-full bg-green-400"></span>
-                            </div>
-                            <span class="text-[10px] text-slate-400 font-mono">NARRATIVE_STRATEGY.TXT</span>
-                        </div>
-
-                        <!-- Content Mockup -->
-                        <div class="space-y-4">
-                            <div class="bg-white p-4 rounded-xl border border-slate-100 shadow-sm">
-                                <span class="text-[9px] text-brandBlue font-bold uppercase tracking-wider block mb-2">Before: 一般常見的普通敘事</span>
-                                <p class="text-xs text-slate-400 line-through">
-                                    我們是一家做環保餐具的品牌，產品用的是麥稈纖維，無毒無異味，歡迎購買，現在買還有打折特價。
-                                </p>
-                            </div>
-                            <div class="flex justify-center my-2 text-brandBlue animate-bounce">
-                                <i class="fa-solid fa-arrow-down-long"></i>
-                            </div>
-                            <div class="bg-gradient-to-tr from-brandBlue/[0.02] to-brandPurple/[0.02] p-4 rounded-xl border border-brandBlue/20 shadow-sm relative overflow-hidden">
-                                <div class="absolute top-0 right-0 bg-brandBlue/10 text-brandBlue text-[8px] font-bold px-2 py-0.5 rounded-bl">優化後：雛燕敘事語氣</div>
-                                <span class="text-[9px] text-brandPurple font-bold uppercase tracking-wider block mb-2">After: 廖苑孜重新鑄造的敘事</span>
-                                <p class="text-xs text-slate-600 font-medium leading-relaxed">
-                                    「這不只是一件餐具，而是你餐桌上那首溫柔的自然協奏曲。我們將大地的麥稈，重新塑造成晨曦中承載美食的器皿。用無毒的生活細節，細膩保護你與家人的每次深呼吸。」
-                                </p>
-                            </div>
-                        </div>
-                        
-                        <!-- Floating metrics -->
-                        <div class="grid grid-cols-2 gap-4 mt-6 pt-6 border-t border-slate-100">
-                            <div class="bg-white p-3 rounded-xl border border-slate-100 flex items-center space-x-3 shadow-sm">
-                                <i class="fa-solid fa-heart text-brandPurple text-sm"></i>
-                                <div>
-                                    <div class="text-[9px] text-slate-400">讀者情感共鳴</div>
-                                    <div class="text-xs font-bold text-slate-700">提升 240%</div>
-                                </div>
-                            </div>
-                            <div class="bg-white p-3 rounded-xl border border-slate-100 flex items-center space-x-3 shadow-sm">
-                                <i class="fa-solid fa-arrow-trend-up text-brandMint text-sm"></i>
-                                <div>
-                                    <div class="text-[9px] text-slate-400">平均頁面停留</div>
-                                    <div class="text-xs font-bold text-slate-700">達 4.2 分鐘</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- WEB DESIGN FOCUS ZONE -->
-    <section id="webdesign" class="py-24 relative overflow-hidden bg-slate-50/50 white-grid-bg">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Left Premium Tech Mockup -->
-                <div class="lg:col-span-6 flex justify-center order-2 lg:order-1 reveal">
-                    <div class="relative w-full max-w-[480px] aspect-[16/10] bg-white border border-slate-200/60 rounded-2xl overflow-hidden shadow-2xl group">
-                        <!-- Top menu bar of simulated browser -->
-                        <div class="h-10 bg-slate-50 border-b border-slate-100 flex items-center justify-between px-4">
-                            <div class="flex space-x-1.5">
-                                <span class="w-3 h-3 rounded-full bg-slate-200"></span>
-                                <span class="w-3 h-3 rounded-full bg-slate-200"></span>
-                                <span class="w-3 h-3 rounded-full bg-slate-200"></span>
-                            </div>
-                            <div class="bg-slate-100 text-[10px] text-slate-400 px-6 py-0.5 rounded-md truncate max-w-[200px]">
-                                liao-yuanzi.com/aquarium
-                            </div>
-                            <i class="fa-solid fa-arrows-rotate text-[10px] text-slate-300"></i>
-                        </div>
-
-                        <!-- Web Body Mockup (Preview representation) -->
-                        <div class="p-6 h-[calc(100%-40px)] bg-slate-50/20 flex flex-col justify-between relative">
-                            <!-- Glowing decor inside mockup -->
-                            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-brandBlue/5 rounded-full filter blur-2xl pointer-events-none"></div>
-
-                            <div class="flex justify-between items-center relative z-10">
-                                <span class="text-xs font-black tracking-wider text-slate-700 font-serif">AQUARIUM.</span>
-                                <div class="flex space-x-2">
-                                    <span class="w-6 h-1 bg-brandBlue rounded-full"></span>
-                                    <span class="w-6 h-1 bg-slate-200 rounded-full"></span>
-                                    <span class="w-6 h-1 bg-slate-200 rounded-full"></span>
-                                </div>
-                            </div>
-
-                            <div class="my-auto space-y-3 relative z-10">
-                                <div class="text-xs font-bold text-slate-800 tracking-wide font-mono">PRODUCING EXPERIENCES</div>
-                                <h4 class="text-xl font-bold text-slate-800 leading-tight">不僅是個精美的網頁，更是高質感的品牌數位客廳。</h4>
-                                <div class="flex space-x-2">
-                                    <div class="px-2.5 py-1 bg-white border border-slate-100 rounded-md text-[9px] font-medium text-slate-500 shadow-sm">精準響應 RWD</div>
-                                    <div class="px-2.5 py-1 bg-white border border-slate-100 rounded-md text-[9px] font-medium text-slate-500 shadow-sm">玻璃感互動</div>
-                                </div>
-                            </div>
-
-                            <div class="flex justify-between items-center text-[9px] text-slate-400 relative z-10 border-t border-slate-100/60 pt-4">
-                                <span>UI // UX // BRANDING</span>
-                                <span>© 2026 Chuyan</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Details -->
-                <div class="lg:col-span-6 space-y-6 order-1 lg:order-2 reveal">
-                    <span class="text-xs font-bold text-brandPurple tracking-widest uppercase">Responsive Digital Spaces</span>
-                    <h2 class="text-3xl sm:text-4xl font-black text-slate-800 tracking-tight">
-                        當科技與文字， <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brandPurple to-brandBlue">在此優雅相遇</span>
-                    </h2>
-                    <p class="text-base text-slate-500 leading-relaxed">
-                        在傳統的開發流程中，文案策劃與網頁工程師往往是脫節的：寫文字的不懂設計，設計網頁的無法精準表達文字深度。廖苑孜提供的是「故事為核心的設計」—— 從核心論點直接生長出視覺樣貌與互動體驗。
-                    </p>
-                    
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-4">
-                        <div class="space-y-2">
-                            <div class="flex items-center space-x-2">
-                                <i class="fa-solid fa-wand-magic text-brandPurple text-sm"></i>
-                                <h4 class="text-sm font-bold text-slate-700">視覺整合度極高</h4>
-                            </div>
-                            <p class="text-xs text-slate-400 leading-relaxed">
-                                使用現代 Tailwind CSS 與細緻 CSS 互動技術，將玻璃擬態與清透白色漸層巧妙鋪設，呈現最純粹的高級質感。
+<ul class="space-y-4 font-label-uppercase text-label-uppercase text-white">
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 核心理念萃取</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 商業敘事框架建立</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 簡報與文案邏輯優化</li>
+</ul>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="asymmetric-grid">
+<div class="col-span-12 md:col-span-5 flex flex-col justify-center order-2 md:order-1">
+<h3 class="font-headline-lg text-headline-lg mb-6 text-white">市場定位與策略 (Positioning)</h3>
+<p class="font-body-lg text-body-lg mb-8 opacity-80 text-white">
+                                在紅海中找到你的藍海。我們透過市場分析與差異化策略，協助你重新定義服務價值，鎖定高價值客戶。
                             </p>
-                        </div>
-                        <div class="space-y-2">
-                            <div class="flex items-center space-x-2">
-                                <i class="fa-solid fa-mobile-screen text-brandMint text-sm"></i>
-                                <h4 class="text-sm font-bold text-slate-700">手機與桌機極致流暢</h4>
-                            </div>
-                            <p class="text-xs text-slate-400 leading-relaxed">
-                                每一行程式都考慮到移動端設備的觸碰點擊，拒絕雜亂與擁擠，提供如水流般順滑的操作。
+<ul class="space-y-4 font-label-uppercase text-label-uppercase text-white">
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 競爭者差異化分析</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 目標受眾畫像描繪</li>
+<li class="flex items-center"><span class="material-symbols-outlined text-primary-fixed mr-2">check_small</span> 服務定價策略諮詢</li>
+</ul>
+</div>
+<div class="col-span-12 md:col-span-6 md:col-start-7 order-1 md:order-2">
+<div class="relative overflow-hidden aspect-[4/3] group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A stylized digital abstract representation of strategic mapping. Deep black background with sharp, interconnected lines in paper-white and vibrant signature-red. The composition is asymmetrical and modern, evoking a sense of navigational precision and business intelligence. High contrast editorial style." src="https://ifreeaprogram.com/api/assets/file/cdf23e4c-b95f-422c-a75d-7016c3d8e192"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="px-margin-edge py-section-gap" data-ch-section="portfolio">
+<div class="max-w-[1440px] mx-auto text-center mb-16">
+<span class="font-label-uppercase text-label-uppercase text-signature-accent">Showcase</span>
+<h2 class="font-headline-lg text-headline-lg text-ink-black mt-2">合作案例</h2>
+</div>
+<!-- Bento Grid Portfolio -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 max-w-[1440px] mx-auto">
+<div class="md:col-span-2 md:row-span-2 border border-ink-black aspect-square md:aspect-auto group relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="A close-up photograph of a minimalist book cover design, very clean and intellectual. High contrast between black typography and ivory paper. The atmosphere is quiet, academic yet modern. Soft daylight illuminating the texture of the paper." src="https://ifreeaprogram.com/api/assets/file/74112759-4ea0-451d-bcf2-882a09d1e456"/>
+<div class="absolute bottom-0 left-0 bg-paper-bg p-6 m-4 border border-ink-black">
+<p class="font-label-uppercase text-label-uppercase mb-1">Case Study 01</p>
+<h4 class="font-headline-md text-headline-md">獨立攝影師品牌定位</h4>
+</div>
+</div>
+<div class="md:col-span-2 border border-ink-black aspect-video group relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="A wide architectural shot of a modern glass building reflecting a clear sky. The photo is cropped boldly, highlighting the sharp lines and geometric patterns. Editorial style, clean and professional, focusing on structure and clarity." src="https://ifreeaprogram.com/api/assets/file/230623e9-fa8f-4f2b-a3c8-53954dbef935"/>
+<div class="absolute bottom-0 left-0 bg-paper-bg p-4 m-4 border border-ink-black">
+<h4 class="font-headline-md text-headline-md text-base">室內設計事務所敘事</h4>
+</div>
+</div>
+<div class="border border-ink-black aspect-square group relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Macro photography of a clockwork mechanism, emphasizing precision and detailed engineering. The metal parts are silver and steel, set against a dark background. Very detailed and sharp focus." src="https://ifreeaprogram.com/api/assets/file/34a278ad-f70d-467b-b2b9-5f473f420f1a"/>
+</div>
+<div class="border border-ink-black aspect-square group relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="A minimalist Japanese tea set on a dark slate table. One single ray of light hits the ceramic bowl. Calm, serene, and perfectly composed. Editorial food and lifestyle photography." src="https://ifreeaprogram.com/api/assets/file/bc6b1b3a-49d3-4660-8c5f-461050024f01"/>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="bg-surface-dim py-section-gap px-margin-edge" data-ch-section="process">
+<div class="max-w-[1440px] mx-auto">
+<div class="asymmetric-grid">
+<div class="col-span-12 md:col-span-5">
+<h2 class="font-display-hero text-display-hero-mobile md:text-display-hero mb-8">合作流程</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">
+                            我們不採取流水線式的服務，每一項委託都是深度的共創過程。
+                        </p>
+</div>
+<div class="col-span-12 md:col-span-6 md:col-start-7">
+<div class="space-y-12">
+<div class="flex gap-8 items-start border-b border-ink-black/10 pb-8">
+<span class="font-label-uppercase text-display-hero-mobile text-signature-accent opacity-30">01</span>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">深度診斷訪談</h3>
+<p class="text-on-surface-variant">60分鐘的一對一訪談，釐清目前的困境、優勢與未來期望達到的目標。</p>
+</div>
+</div>
+<div class="flex gap-8 items-start border-b border-ink-black/10 pb-8">
+<span class="font-label-uppercase text-display-hero-mobile text-signature-accent opacity-30">02</span>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">品牌故事地圖</h3>
+<p class="text-on-surface-variant">我們將訪談內容轉化為視覺化的故事地圖，確認品牌核心價值與論調。</p>
+</div>
+</div>
+<div class="flex gap-8 items-start border-b border-ink-black/10 pb-8">
+<span class="font-label-uppercase text-display-hero-mobile text-signature-accent opacity-30">03</span>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">定位報告與文案</h3>
+<p class="text-on-surface-variant">交付完整的品牌定位手冊，包含核心金句、市場切入點建議與作品集敘事結構。</p>
+</div>
+</div>
+<div class="flex gap-8 items-start pb-8">
+<span class="font-label-uppercase text-display-hero-mobile text-signature-accent opacity-30">04</span>
+<div>
+<h3 class="font-headline-md text-headline-md mb-2">持續優化建議</h3>
+<p class="text-on-surface-variant">根據市場回饋，進行後續的細部調整，確保定位能真實帶來商業轉化。</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="px-margin-edge py-section-gap overflow-hidden" data-ch-section="testimonials">
+<div class="max-w-[1440px] mx-auto relative">
+<div class="asymmetric-grid">
+<div class="col-span-12 md:col-span-10 md:col-start-2">
+<div class="relative py-24 border-y border-ink-black">
+<span class="material-symbols-outlined absolute -top-8 left-0 text-7xl text-signature-accent opacity-20" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="font-headline-lg text-headline-lg italic leading-relaxed text-ink-black mb-8">
+                                「在與雛燕合作前，我的作品集只是一堆圖片的堆疊。他們幫我理出了一條清晰的邏輯，現在向客戶介紹我的服務時，我感到前所未有的自信與專業感。」
                             </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- PORTFOLIO SECTION -->
-    <section id="portfolio" class="py-24 relative overflow-hidden bg-white">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <!-- Section Header -->
-            <div class="max-w-3xl mb-16 text-center mx-auto reveal">
-                <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">Proven Experience</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-slate-800 mt-2 mb-4 tracking-tight">
-                    實戰案例與合作軌跡
-                </h2>
-                <p class="text-base text-slate-500 max-w-xl mx-auto">
-                    廖苑孜曾與多家知名品牌、社群平台與政府專案深入協作，留下精采作品印記。
-                </p>
-                <div class="w-16 h-1 bg-gradient-to-r from-brandBlue to-brandPurple rounded-full mx-auto mt-4"></div>
-            </div>
-
-            <!-- Case Studies Timeline/Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                
-                <!-- Case 1 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandBlue/10 text-brandBlue px-3 py-1 rounded-full font-bold tracking-wider">SEO CONTENT</span>
-                            <span class="text-[11px] text-slate-400 font-mono">01 // MYFEEL</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandBlue transition-colors">MYFEEL 品感覺 SEO 內容撰寫</h4>
-                        <p class="text-xs text-slate-400 mb-4">長期深度合作關鍵字佈局</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            針對旗下核心產品與家電精品進行 SEO 優化及內容創作，以高價值深度的文章結構，成功推動品牌在搜尋引擎上的高度曝光。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2022 - Present</span>
-                        <span class="text-brandBlue group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-                <!-- Case 2 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandPurple/10 text-brandPurple px-3 py-1 rounded-full font-bold tracking-wider">BRAND STORY</span>
-                            <span class="text-[11px] text-slate-400 font-mono">02 // COOPERATION</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandPurple transition-colors">莎文主藝 文案企劃合作</h4>
-                        <p class="text-xs text-slate-400 mb-4">品牌語調建構與文字整合</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            深度梳理品牌的藝術感核心，將藝術價值、自然製程轉化為溫柔的品牌外衣與感性文案體系，拉近客戶與美學產品的距離。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2023</span>
-                        <span class="text-brandPurple group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-                <!-- Case 3 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandMint/10 text-brandMint px-3 py-1 rounded-full font-bold tracking-wider">VIDEO SCRIPT</span>
-                            <span class="text-[11px] text-slate-400 font-mono">03 // VIDEO</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandMint transition-colors">不負責爆報 影音腳本製作</h4>
-                        <p class="text-xs text-slate-400 mb-4">影像節奏與資訊架構拆解</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            負責影音內容腳本撰寫與策劃，在短時間內將複雜繁瑣的資訊重新提煉，融進生動、具趣味性與高吸睛力的故事分鏡中。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2023 - 2024</span>
-                        <span class="text-brandMint group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-                <!-- Case 4 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandBlue/10 text-brandBlue px-3 py-1 rounded-full font-bold tracking-wider">SOCIAL MARKETING</span>
-                            <span class="text-[11px] text-slate-400 font-mono">04 // COMMUNITY</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandBlue transition-colors">文案人聊文案事 社群內容</h4>
-                        <p class="text-xs text-slate-400 mb-4">垂直社群高黏著度內容產出</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            策劃高質感文案深度長圖文，剖析文字技巧與品牌實務。獲得文字工作者、行銷人員高度迴響與深度收藏。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2024</span>
-                        <span class="text-brandBlue group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-                <!-- Case 5 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandPurple/10 text-brandPurple px-3 py-1 rounded-full font-bold tracking-wider">EVENT MANAGEMENT</span>
-                            <span class="text-[11px] text-slate-400 font-mono">05 // GOVERNMENT</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandPurple transition-colors">新世代青年城市論壇 志工小編</h4>
-                        <p class="text-xs text-slate-400 mb-4">跨平台大型活動宣傳與報導</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            擔任新北市教育局 2021 新世代青年城市論壇活動志工小編，在極短的時間內抓出活動亮點、撰寫即時文案並管理社群回饋。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2021</span>
-                        <span class="text-brandPurple group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-                <!-- Case 6 -->
-                <div class="glass-panel p-6 sm:p-8 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="flex justify-between items-start mb-6">
-                            <span class="text-[10px] bg-brandMint/10 text-brandMint px-3 py-1 rounded-full font-bold tracking-wider">CREATIVE TRAINING</span>
-                            <span class="text-[11px] text-slate-400 font-mono">06 // KNOWLEDGE</span>
-                        </div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-3 group-hover:text-brandMint transition-colors">南方編劇培育工作坊</h4>
-                        <p class="text-xs text-slate-400 mb-4">編劇大綱與敘事核心修煉</p>
-                        <p class="text-sm text-slate-500 leading-relaxed">
-                            參與高雄市文化局南方編劇培育工作坊核心培訓，深入學習情境與角色塑造。將編劇中的戲劇張力與節奏感融入日常品牌敘事中。
-                        </p>
-                    </div>
-                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                        <span>專案時間：2025</span>
-                        <span class="text-brandMint group-hover:underline">詳細細節 <i class="fa-solid fa-angle-right ml-1"></i></span>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- CORE PRODUCTS & SOLUTIONS SECTION -->
-    <section id="products" class="py-24 relative overflow-hidden bg-white">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <!-- Section Header -->
-            <div class="max-w-3xl mb-16 text-center mx-auto reveal">
-                <span class="text-xs font-bold text-brandMint tracking-widest uppercase">Core Solutions</span>
-                <h2 class="text-3xl sm:text-4xl font-black text-slate-800 mt-2 mb-4 tracking-tight">
-                    核心產品與技術解決方案
-                </h2>
-                <p class="text-base text-slate-500 max-w-xl mx-auto">
-                    三種規格的品牌建築方案，根據你的起點與目標，找到最適合的成長路徑。
-                </p>
-                <div class="w-16 h-1 bg-gradient-to-r from-brandMint to-brandBlue rounded-full mx-auto mt-4"></div>
-            </div>
-
-            <!-- Products Grid Cards (3 Cards) -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                
-                <!-- Product 1: 訪談與品牌故事撰寫 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-14 h-14 rounded-xl bg-brandBlue/10 text-brandBlue flex items-center justify-center mb-6 group-hover:bg-brandBlue group-hover:text-white transition-all duration-300">
-                            <i class="fa-brands fa-github text-2xl"></i>
-                        </div>
-                        <div class="mb-4 inline-flex items-center px-3 py-1 bg-brandBlue/10 text-brandBlue rounded-full text-[10px] font-bold tracking-wider">適合起步品牌</div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">訪談與品牌故事撰寫</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">INTERVIEW & NARRATIVE</p>
-                        <p class="text-sm text-slate-500 leading-relaxed mb-4">
-                            90分鐘對話，幫你整理「你在做什麼」。
-                        </p>
-                        <div class="flex items-start space-x-2 text-xs text-brandBlue font-medium">
-                            <i class="fa-solid fa-arrow-right text-[10px] mt-1 flex-shrink-0"></i>
-                            <span>給你一版可以直接用的品牌故事</span>
-                        </div>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center">
-                        <a href="https://www.example.com" class="text-xs text-brandBlue font-medium hover:underline">雛燕與異想海生館</a>
-                        <i class="fa-solid fa-external-link-alt text-[10px] text-slate-300 group-hover:text-brandBlue transition-colors"></i>
-                    </div>
-                </div>
-
-                <!-- Product 2: 形象網站 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-14 h-14 rounded-xl bg-brandPurple/10 text-brandPurple flex items-center justify-center mb-6 group-hover:bg-brandPurple group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-globe text-2xl"></i>
-                        </div>
-                        <div class="mb-4 inline-flex items-center px-3 py-1 bg-brandPurple/10 text-brandPurple rounded-full text-[10px] font-bold tracking-wider">最多人選擇</div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">形象網站</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">BRAND WEBSITE</p>
-                        <p class="text-sm text-slate-500 leading-relaxed mb-4">
-                            品牌故事撰寫 / 品牌定位整理 / 官網首頁 / About 文案
-                        </p>
-                        <div class="flex items-start space-x-2 text-xs text-brandPurple font-medium">
-                            <i class="fa-solid fa-arrow-right text-[10px] mt-1 flex-shrink-0"></i>
-                            <span>讓你有一個可以明確展示作品集與成果的第一個家</span>
-                        </div>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center">
-                        <a href="https://www.example.com" class="text-xs text-brandPurple font-medium hover:underline">雛燕與異想海生館</a>
-                        <i class="fa-solid fa-external-link-alt text-[10px] text-slate-300 group-hover:text-brandPurple transition-colors"></i>
-                    </div>
-                </div>
-
-                <!-- Product 3: 銷售頁串接＋部落格 -->
-                <div class="glass-panel p-8 rounded-2xl border border-white/60 shadow-sm hover:shadow-xl hover:translate-y-[-4px] transition-all duration-300 flex flex-col justify-between group reveal">
-                    <div>
-                        <div class="w-14 h-14 rounded-xl bg-brandMint/10 text-brandMint flex items-center justify-center mb-6 group-hover:bg-brandMint group-hover:text-white transition-all duration-300">
-                            <i class="fa-solid fa-rocket text-2xl"></i>
-                        </div>
-                        <div class="mb-4 inline-flex items-center px-3 py-1 bg-brandMint/10 text-brandMint rounded-full text-[10px] font-bold tracking-wider">進階方案</div>
-                        <h4 class="text-lg font-bold text-slate-800 mb-2">銷售頁串接＋部落格</h4>
-                        <p class="text-xs text-slate-400 mb-4 font-mono">SALES & BLOG SYSTEM</p>
-                        <p class="text-sm text-slate-500 leading-relaxed mb-4">
-                            品牌故事 / 銷售頁文案 / 服務敘事設計
-                        </p>
-                        <div class="flex items-start space-x-2 text-xs text-brandMint font-medium">
-                            <i class="fa-solid fa-arrow-right text-[10px] mt-1 flex-shrink-0"></i>
-                            <span>幫你建立可重複利用的資產推廣服務、產品或記錄傳達故事、理念、計畫</span>
-                        </div>
-                    </div>
-                    <div class="mt-6 pt-4 border-t border-slate-100 flex justify-between items-center">
-                        <a href="https://www.example.com" class="text-xs text-brandMint font-medium hover:underline">雛燕與異想海生館</a>
-                        <i class="fa-solid fa-external-link-alt text-[10px] text-slate-300 group-hover:text-brandMint transition-colors"></i>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- SOCIAL CONNECTIONS & DEPENDENCIES SECTION -->
-    <section id="social" class="py-20 relative overflow-hidden bg-white/50 backdrop-blur-sm border-y border-slate-100">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <!-- Section Header -->
-            <div class="max-w-3xl mb-12 text-center mx-auto">
-                <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">External Dependencies</span>
-                <h3 class="text-2xl font-bold text-slate-800 mt-2 mb-4">連線與互聯</h3>
-                <p class="text-sm text-slate-500">在社群中找到廖苑孜，看品牌如何在各平台綻放。</p>
-            </div>
-
-            <!-- Social Links Grid (Dependencies Style) -->
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto">
-                <!-- LINE -->
-                <a href="https://lin.ee/w7Fmh09" target="_blank" rel="noopener noreferrer" class="group glass-panel p-6 rounded-2xl border border-white/60 hover:border-brandBlue/40 hover:shadow-lg transition-all duration-300 flex flex-col items-center justify-center text-center space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-brandBlue/10 to-brandBlue/5 flex items-center justify-center text-brandBlue group-hover:bg-brandBlue group-hover:text-white transition-all duration-300">
-                        <i class="fa-brands fa-line text-xl"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-700 group-hover:text-brandBlue transition-colors">LINE</h4>
-                        <p class="text-[10px] text-slate-400 mt-0.5">即時互動</p>
-                    </div>
-                </a>
-
-                <!-- Facebook -->
-                <a href="https://www.facebook.com/aquariumandthelittleswallow" target="_blank" rel="noopener noreferrer" class="group glass-panel p-6 rounded-2xl border border-white/60 hover:border-brandPurple/40 hover:shadow-lg transition-all duration-300 flex flex-col items-center justify-center text-center space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-brandPurple/10 to-brandPurple/5 flex items-center justify-center text-brandPurple group-hover:bg-brandPurple group-hover:text-white transition-all duration-300">
-                        <i class="fa-brands fa-facebook-f text-xl"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-700 group-hover:text-brandPurple transition-colors">Facebook</h4>
-                        <p class="text-[10px] text-slate-400 mt-0.5">品牌動態</p>
-                    </div>
-                </a>
-
-                <!-- Instagram -->
-                <a href="https://www.instagram.com/b120548/?hl=zh-tw" target="_blank" rel="noopener noreferrer" class="group glass-panel p-6 rounded-2xl border border-white/60 hover:border-brandMint/40 hover:shadow-lg transition-all duration-300 flex flex-col items-center justify-center text-center space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-brandMint/10 to-brandMint/5 flex items-center justify-center text-brandMint group-hover:bg-brandMint group-hover:text-white transition-all duration-300">
-                        <i class="fa-brands fa-instagram text-xl"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-700 group-hover:text-brandMint transition-colors">Instagram</h4>
-                        <p class="text-[10px] text-slate-400 mt-0.5">視覺敘事</p>
-                    </div>
-                </a>
-
-                <!-- Threads -->
-                <a href="https://www.threads.com/@b120548" target="_blank" rel="noopener noreferrer" class="group glass-panel p-6 rounded-2xl border border-white/60 hover:border-slate-400/40 hover:shadow-lg transition-all duration-300 flex flex-col items-center justify-center text-center space-y-3">
-                    <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-slate-500/10 to-slate-500/5 flex items-center justify-center text-slate-600 group-hover:bg-slate-600 group-hover:text-white transition-all duration-300">
-                        <i class="fa-brands fa-threads text-xl"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xs font-bold text-slate-700 group-hover:text-slate-600 transition-colors">Threads</h4>
-                        <p class="text-[10px] text-slate-400 mt-0.5">深度對話</p>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONSULTATION CTA SECTION -->
-    <section id="consultation" class="py-24 relative overflow-hidden bg-slate-50/70 white-grid-bg">
-        <div class="max-w-4xl mx-auto px-6 relative z-10">
-            <!-- Core Box Wrapper -->
-            <div class="glass-panel p-8 sm:p-14 rounded-3xl border border-white shadow-2xl relative overflow-hidden reveal">
-                <!-- Inner decoration element -->
-                <div class="absolute -top-24 -left-24 w-60 h-60 bg-brandBlue/5 rounded-full filter blur-3xl"></div>
-                <div class="absolute -bottom-24 -right-24 w-60 h-60 bg-brandPurple/5 rounded-full filter blur-3xl"></div>
-
-                <div class="relative z-10 text-center space-y-6">
-                    <span class="text-xs font-bold text-brandBlue tracking-widest uppercase">Consultation Booking</span>
-                    <h2 class="text-3xl sm:text-4xl font-black text-slate-800 tracking-tight leading-tight">
-                        讓我們一起把品牌的聲音，<br>
-                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brandBlue via-brandPurple to-brandMint">整理成更清晰、更有記憶點的樣子。</span>
-                    </h2>
-                    <p class="text-base text-slate-500 max-w-lg mx-auto leading-relaxed">
-                        不管是想定位品牌故事、策劃內容版圖，或是想建立充滿未來感與溫度的品牌首頁官網，廖苑孜都將陪伴你理清盲點，優雅出發。
+<div class="flex items-center gap-4">
+<div class="w-12 h-[1px] bg-ink-black"></div>
+<p class="font-label-uppercase text-label-uppercase">林小燕 — 獨立設計師 / 品牌創辦人</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="px-margin-edge py-section-gap bg-paper-bg" data-ch-section="faq">
+<div class="max-w-[1440px] mx-auto">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">常見問題</h2>
+<div class="editorial-rule w-24"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-grid gap-y-12">
+<div class="border-l-2 border-signature-accent pl-6">
+<h4 class="font-headline-md text-headline-md mb-4 text-lg">我已經有作品集了，為什麼還需要品牌整理？</h4>
+<p class="text-on-surface-variant">作品集只是「成果」，而品牌整理是「理由」。客戶不只買你的產出，更買你的思考邏輯。整理品牌能讓你吸引「對的客戶」，而不只是「任何客戶」。</p>
+</div>
+<div class="border-l-2 border-signature-accent pl-6">
+<h4 class="font-headline-md text-headline-md mb-4 text-lg">諮詢大概需要花費多少時間？</h4>
+<p class="text-on-surface-variant">核心流程通常在 2-4 週內完成。我們深知一人公司時間寶貴，因此流程設計為高效率、重點式的深度交流。</p>
+</div>
+<div class="border-l-2 border-signature-accent pl-6">
+<h4 class="font-headline-md text-headline-md mb-4 text-lg">適合完全沒有品牌基礎的新手嗎？</h4>
+<p class="text-on-surface-variant">非常適合。在開始階段就建立正確的品牌定位，能幫你省去未來數年摸索與重塑的成本。</p>
+</div>
+<div class="border-l-2 border-signature-accent pl-6">
+<h4 class="font-headline-md text-headline-md mb-4 text-lg">你們會提供設計服務嗎？</h4>
+<p class="text-on-surface-variant">我們專注於「敘事」與「策略」。若有視覺設計需求，我們可以推薦合適的合作夥伴或針對現有設計提供指導建議。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-margin-edge py-section-gap bg-primary-container text-white" data-ch-section="contact">
+<div class="max-w-[1440px] mx-auto asymmetric-grid">
+<div class="col-span-12 md:col-span-6">
+<h2 class="font-display-hero text-display-hero-mobile md:text-display-hero mb-8 text-white">啟動對話</h2>
+<p class="font-body-lg text-body-lg mb-12 opacity-80 text-white">
+                        如果你也想告別雜亂的簡報與低效的溝通，歡迎隨時聯絡。我們期待聽見你的品牌願景。
                     </p>
-
-                    <!-- CTA Buttons Section -->
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10">
-                        <!-- Google Form Button -->
-                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfXkyExhApQn1zafD82fyBQu9o86p6izjICgKeZv-VLnT17Ew/viewform?usp=header" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center space-x-2 px-8 py-3.5 rounded-xl bg-gradient-to-r from-brandMint to-brandBlue text-white font-semibold shadow-md hover:shadow-glow hover:opacity-95 transition-all duration-300">
-                            <i class="fa-solid fa-pen-to-square text-sm"></i>
-                            <span>立即填寫需求表單</span>
-                        </a>
-                        <!-- Or Divider -->
-                        <div class="flex items-center space-x-3 sm:space-x-2 text-xs text-slate-400">
-                            <div class="hidden sm:block w-px h-6 bg-slate-200"></div>
-                            <span>或者</span>
-                            <div class="hidden sm:block w-px h-6 bg-slate-200"></div>
-                        </div>
-                        <!-- Local Form Button -->
-                        <button type="button" id="toggleFormBtn" class="inline-flex items-center justify-center space-x-2 px-8 py-3.5 rounded-xl border-2 border-slate-300 text-slate-700 font-semibold hover:border-brandBlue hover:text-brandBlue transition-all duration-300">
-                            <i class="fa-solid fa-message text-sm"></i>
-                            <span>發送快速諮詢</span>
+<div class="space-y-6">
+<a class="flex items-center gap-4 group" href="https://lin.ee/7mv2Rwo">
+<div class="w-12 h-12 border border-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-white">chat_bubble</span>
+</div>
+<span class="font-label-uppercase text-label-uppercase text-white">加入官方 Line@</span>
+</a>
+<a class="flex items-center gap-4 group" href="mailto:b120548@gmail.com">
+<div class="w-12 h-12 border border-white flex items-center justify-center group-hover:bg-primary group-hover:border-primary transition-all">
+<span class="material-symbols-outlined text-white">mail</span>
+</div>
+<span class="font-label-uppercase text-label-uppercase text-white">b120548@gmail.com</span>
+</a>
+</div>
+</div>
+<div class="col-span-12 md:col-span-5 md:col-start-8 mt-12 md:mt-0">
+<form action="#" class="space-y-8">
+<div>
+<label class="font-label-uppercase text-label-uppercase text-primary-fixed block mb-2">NAME</label>
+<input class="w-full bg-transparent border-b-2 border-white/30 focus:border-primary-fixed outline-none py-2 px-0 transition-colors placeholder:text-white/30 text-white" placeholder="您的姓名" type="text"/>
+</div>
+<div>
+<label class="font-label-uppercase text-label-uppercase text-primary-fixed block mb-2">SERVICE INTERESTED</label>
+<select class="w-full bg-primary-container border-b-2 border-white/30 focus:border-primary-fixed outline-none py-2 px-0 transition-colors text-white">
+<option>品牌故事敘事</option>
+<option>市場定位策略</option>
+<option>全面諮詢專案</option>
+</select>
+</div>
+<div>
+<label class="font-label-uppercase text-label-uppercase text-primary-fixed block mb-2">MESSAGE</label>
+<textarea class="w-full bg-transparent border-b-2 border-white/30 focus:border-primary-fixed outline-none py-2 px-0 transition-colors placeholder:text-white/30 text-white" placeholder="請簡單敘述您的品牌現況與需求" rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-white text-primary-container font-label-uppercase text-label-uppercase hover:bg-primary-fixed hover:text-primary-container transition-all" type="submit">
+                            提交需求
                         </button>
-                    </div>
-
-                    <!-- Embedded Interactive Appointment Card/Form -->
-                    <div id="formContainer" class="bg-white/80 border border-slate-100 rounded-2xl p-6 sm:p-8 text-left shadow-premium mt-10 max-w-xl mx-auto hidden">
-                        <h4 class="text-base font-bold text-slate-800 mb-4 flex items-center">
-                            <i class="fa-solid fa-calendar-days text-brandBlue mr-2"></i> 快速預約：與雛燕諮詢
-                        </h4>
-                        
-                        <form id="consultationForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div class="space-y-1">
-                                    <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">聯絡大名 *</label>
-                                    <input type="text" required id="formName" class="w-full bg-slate-50 border border-slate-200/60 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-brandBlue transition-all" placeholder="例如：林先生">
-                                </div>
-                                <div class="space-y-1">
-                                    <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">電子信箱 *</label>
-                                    <input type="email" required id="formEmail" class="w-full bg-slate-50 border border-slate-200/60 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-brandBlue transition-all" placeholder="yourname@gmail.com">
-                                </div>
-                            </div>
-                            <div class="space-y-1">
-                                <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">諮詢主題 *</label>
-                                <select id="formSubject" class="w-full bg-slate-50 border border-slate-200/60 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-brandBlue transition-all">
-                                    <option value="copywriting">品牌文案企劃整合</option>
-                                    <option value="strategy">長期內容策略與語調</option>
-                                    <option value="webdesign">網頁設計與數位體驗</option>
-                                    <option value="consultation">一對一品牌梳理工作坊</option>
-                                </select>
-                            </div>
-                            <div class="space-y-1">
-                                <label class="text-[11px] font-bold text-slate-400 uppercase tracking-wider">簡短描述您的品牌或想法</label>
-                                <textarea id="formMessage" rows="3" class="w-full bg-slate-50 border border-slate-200/60 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-brandBlue transition-all resize-none" placeholder="告訴我您目前遇到什麼表達或排版卡點..."></textarea>
-                            </div>
-
-                            <div class="flex gap-3">
-                                <button type="submit" id="submitBtn" class="flex-1 bg-gradient-to-r from-brandBlue to-brandPurple text-white font-semibold py-3.5 rounded-xl shadow-md hover:shadow-glow hover:opacity-95 transition-all duration-300 flex items-center justify-center space-x-2">
-                                    <span>發送諮詢意向</span>
-                                    <i class="fa-solid fa-paper-plane text-xs"></i>
-                                </button>
-                                <button type="button" id="cancelFormBtn" class="px-6 bg-slate-100 text-slate-600 font-semibold py-3.5 rounded-xl hover:bg-slate-200 transition-all duration-300">
-                                    <i class="fa-solid fa-x"></i>
-                                </button>
-                            </div>
-                        </form>
-
-                        <!-- Form Feedback Container (Hidden initially) -->
-                        <div id="formFeedback" class="hidden text-center py-6 space-y-3">
-                            <div class="w-12 h-12 rounded-full bg-brandMint/15 text-brandMint flex items-center justify-center mx-auto text-lg animate-bounce">
-                                <i class="fa-solid fa-check"></i>
-                            </div>
-                            <h5 class="text-base font-bold text-slate-800">諮詢需求發送成功！</h5>
-                            <p class="text-xs text-slate-500 max-w-sm mx-auto">
-                                感謝您的來信，雛燕已在海洋中收到您的訊息！廖苑孜將會在 48 小時內通過電子信箱與您聯繫。
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer class="bg-slate-900 text-white relative overflow-hidden py-16">
-        <!-- Overlay subtle purple filter -->
-        <div class="absolute bottom-0 right-0 w-80 h-80 bg-brandPurple/5 rounded-full filter blur-3xl"></div>
-        
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-slate-800 pb-12 mb-12">
-                
-                <!-- Col 1: Brand Intro -->
-                <div class="md:col-span-2 space-y-4">
-                    <div class="flex items-center space-x-3">
-                        <div class="w-8 h-8 rounded-lg bg-white p-[1px]">
-                            <div class="w-full h-full bg-slate-900 rounded-[7px] flex items-center justify-center">
-                                <span class="font-bold text-transparent bg-clip-text bg-gradient-to-r from-brandBlue to-brandPurple font-serif text-sm">Y</span>
-                            </div>
-                        </div>
-                        <span class="font-bold tracking-wider text-white">廖苑孜｜雛燕與異想海生館</span>
-                    </div>
-                    <p class="text-sm text-slate-400 leading-relaxed max-w-sm">
-                        透過文字策略與極致視覺體驗，陪伴一人公司、精品小品牌找到屬於自己的核心頻率。讓表達更自由，被世界溫柔記住。
-                    </p>
-                </div>
-
-                <!-- Col 2: Navigation links -->
-                <div class="space-y-4">
-                    <h5 class="text-xs font-bold text-slate-500 uppercase tracking-widest">系統地圖</h5>
-                    <ul class="space-y-2.5 text-sm text-slate-300">
-                        <li><a href="#home" class="hover:text-brandBlue transition-colors">回到首頁</a></li>
-                        <li><a href="#about" class="hover:text-brandBlue transition-colors">關於廖苑孜</a></li>
-                        <li><a href="#services" class="hover:text-brandBlue transition-colors">顧問主張</a></li>
-                        <li><a href="#portfolio" class="hover:text-brandBlue transition-colors">實戰案例展示</a></li>
-                    </ul>
-                </div>
-
-                <!-- Col 3: System Status -->
-                <div class="space-y-4">
-                    <h5 class="text-xs font-bold text-slate-500 uppercase tracking-widest">系統狀態</h5>
-                    <ul class="space-y-2.5 text-sm text-slate-300">
-                        <li class="flex items-center space-x-2">
-                            <span class="w-1.5 h-1.5 rounded-full bg-brandMint animate-pulse"></span>
-                            <span class="text-xs text-slate-400">Status: Ready to Connect</span>
-                        </li>
-                        <li class="text-xs text-slate-400">
-                            聯絡信箱: <a href="mailto:info@chuyan.tech" class="text-slate-300 hover:text-brandBlue underline">info@chuyan.tech</a>
-                        </li>
-                        <li class="text-xs text-slate-400">
-                            諮詢渠道: LINE / Zoom / Google Meet
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-
-            <!-- Footer Bottom -->
-            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-                <p>© 2026 廖苑孜 雛燕與異想海生館. All rights reserved.</p>
-                <div class="flex space-x-6">
-                    <a href="#" class="hover:text-slate-300"><i class="fa-brands fa-instagram text-base"></i></a>
-                    <a href="#" class="hover:text-slate-300"><i class="fa-brands fa-facebook text-base"></i></a>
-                    <a href="#" class="hover:text-slate-300"><i class="fa-brands fa-linkedin text-base"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script>
-        /* 1. INTERACTIVE CANVAS BACKGROUND SYSTEM */
-        const canvas = document.getElementById('techCanvas');
-        const ctx = canvas.getContext('2d');
-        let particlesArray = [];
-        
-        function resizeCanvas() {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resizeCanvas);
-        resizeCanvas();
-
-        class Particle {
-            constructor() {
-                this.x = Math.random() * canvas.width;
-                this.y = Math.random() * canvas.height;
-                this.size = Math.random() * 2 + 1;
-                this.speedX = (Math.random() - 0.5) * 0.25;
-                this.speedY = (Math.random() - 0.5) * 0.25;
-            }
-            update() {
-                this.x += this.speedX;
-                this.y += this.speedY;
-
-                // Bounce back on boundaries
-                if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
-                if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
-            }
-            draw() {
-                ctx.fillStyle = 'rgba(37, 99, 235, 0.12)';
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fill();
-            }
-        }
-
-        function initParticles() {
-            particlesArray = [];
-            const numberOfParticles = Math.floor((canvas.width * canvas.height) / 18000);
-            for (let i = 0; i < Math.min(numberOfParticles, 80); i++) {
-                particlesArray.push(new Particle());
-            }
-        }
-        initParticles();
-
-        function animateParticles() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            for (let i = 0; i < particlesArray.length; i++) {
-                particlesArray[i].update();
-                particlesArray[i].draw();
-
-                // Check distance between particles to draw connecting lines
-                for (let j = i + 1; j < particlesArray.length; j++) {
-                    const dx = particlesArray[i].x - particlesArray[j].x;
-                    const dy = particlesArray[i].y - particlesArray[j].y;
-                    const distance = Math.sqrt(dx * dx + dy * dy);
-
-                    if (distance < 120) {
-                        ctx.beginPath();
-                        ctx.strokeStyle = `rgba(124, 58, 237, ${0.04 * (1 - distance / 120)})`;
-                        ctx.lineWidth = 0.5;
-                        ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                        ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                        ctx.stroke();
-                        ctx.closePath();
-                    }
-                }
-            }
-            requestAnimationFrame(animateParticles);
-        }
-        animateParticles();
-
-
-        /* 2. REVEAL ANIMATIONS ON SCROLL */
-        const revealElements = document.querySelectorAll('.reveal');
-        function checkReveal() {
-            const triggerBottom = window.innerHeight * 0.88;
-            revealElements.forEach(el => {
-                const elementTop = el.getBoundingClientRect().top;
-                if (elementTop < triggerBottom) {
-                    el.classList.add('active');
-                }
-            });
-        }
-        window.addEventListener('scroll', checkReveal);
-        // Trigger initial check
-        setTimeout(checkReveal, 200);
-
-
-        /* 3. TYPEWRITER EFFECT ON HERO HEADER */
-        const textToType = "你的專屬內容魔法師！";
-        const typingTarget = document.getElementById('typingTarget');
-        let index = 0;
-        let isTyping = true;
-
-        function typeEffect() {
-            if (isTyping) {
-                if (index < textToType.length) {
-                    typingTarget.textContent += textToType.charAt(index);
-                    index++;
-                    setTimeout(typeEffect, 120);
-                } else {
-                    // Stop blinking and cursor stay solid
-                    isTyping = false;
-                }
-            }
-        }
-        window.onload = function() {
-            setTimeout(typeEffect, 500);
+</form>
+<p class="mt-8 font-caption-offset text-caption-offset opacity-70 text-white">
+                        或者您可以直接填寫 <a class="underline hover:text-primary-fixed" href="https://docs.google.com/forms/d/e/1FAIpQLSfXkyExhApQn1zafD82fyBQu9o86p6izjICgKeZv-VLnT17Ew/viewform?usp=header" target="_blank">詳細諮詢表單</a>
+</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap border-t-2 border-ink-black">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-grid px-margin-edge py-12 max-w-[1440px] mx-auto items-start">
+<div class="md:col-span-4">
+<a class="font-headline-md text-headline-md text-ink-black block mb-4" href="#">雛燕與異想海生館</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">
+                    致力於為獨立創作者與小品牌，打造具備靈魂與商務邏輯的品牌定位。
+                </p>
+</div>
+<div class="md:col-span-2">
+<h5 class="font-label-uppercase text-label-uppercase text-ink-black mb-6">Explore</h5>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="text-on-surface-variant hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="about.html">About</a></li>
+<li><a class="text-on-surface-variant hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="services.html">Services</a></li>
+<li><a class="text-on-surface-variant hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="cases.html">Case Studies</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h5 class="font-label-uppercase text-label-uppercase text-ink-black mb-6">Contact</h5>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li><a class="hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="mailto:b120548@gmail.com">b120548@gmail.com</a></li>
+<li><a class="hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="https://lin.ee/w7Fmh09">Line Official</a></li>
+<li><a class="hover:text-signature-accent underline transition-opacity opacity-80 hover:opacity-100" href="https://www.instagram.com/b120548">Instagram: @b120548</a></li>
+</ul>
+</div>
+<div class="md:col-span-3">
+<h5 class="font-label-uppercase text-label-uppercase text-ink-black mb-6">Newsletter</h5>
+<div class="flex">
+<input class="bg-surface-dim border-b-2 border-ink-black py-2 px-4 w-full outline-none" placeholder="Email" type="email"/>
+<button class="bg-ink-black text-paper-bg px-4 py-2 hover:bg-signature-accent transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="col-span-12 mt-12 pt-8 border-t border-ink-black/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-80">© 2024 雛燕與異想海生館. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-signature-accent" href="#">Privacy Policy</a>
+<a class="font-label-uppercase text-label-uppercase text-on-surface-variant hover:text-signature-accent" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll reveal interaction
+        const observerOptions = {
+            threshold: 0.1
         };
 
-
-        /* 4. HERO BUTTON DYNAMIC HOVER EFFECTS */
-        const heroCTA = document.getElementById('heroCTA');
-        const heroCTAText = document.getElementById('heroCTAText');
-        const heroCTAIcon = document.getElementById('heroCTAIcon');
-
-        function onHeroHover(isHovering) {
-            if (isHovering) {
-                heroCTAText.textContent = "Status: Ready to Connect";
-                heroCTAIcon.classList.remove('fa-arrow-right');
-                heroCTAIcon.classList.add('fa-plug');
-            } else {
-                heroCTAText.textContent = "與雛燕諮詢";
-                heroCTAIcon.classList.remove('fa-plug');
-                heroCTAIcon.classList.add('fa-arrow-right');
-            }
-        }
-
-
-        /* 5. MOBILE MENU INTERACTION */
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mobileDrawer = document.getElementById('mobileDrawer');
-        const bar1 = document.getElementById('bar1');
-        const bar2 = document.getElementById('bar2');
-        const bar3 = document.getElementById('bar3');
-
-        mobileMenuBtn.addEventListener('click', () => {
-            const isOpen = !mobileDrawer.classList.contains('hidden');
-            if (isOpen) {
-                // Close
-                mobileDrawer.classList.add('hidden');
-                bar1.classList.remove('rotate-45', 'translate-y-2');
-                bar2.classList.remove('opacity-0');
-                bar3.classList.remove('-rotate-45', '-translate-y-2');
-            } else {
-                // Open
-                mobileDrawer.classList.remove('hidden');
-                bar1.classList.add('rotate-45', 'translate-y-2');
-                bar2.classList.add('opacity-0');
-                bar3.classList.add('-rotate-45', '-translate-y-2');
-            }
-        });
-
-        // Close mobile drawer upon click on mobile links
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', () => {
-                mobileDrawer.classList.add('hidden');
-                bar1.classList.remove('rotate-45', 'translate-y-2');
-                bar2.classList.remove('opacity-0');
-                bar3.classList.remove('-rotate-45', '-translate-y-2');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
             });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'ease-out', 'opacity-0', 'translate-y-8');
+            observer.observe(section);
         });
-
-
-        /* 6. HEADER BLUR AND COMPACT ON SCROLL */
-        const mainHeader = document.getElementById('mainHeader');
-        window.addEventListener('scroll', () => {
-            if (window.scrollY > 40) {
-                mainHeader.classList.add('shadow-md', 'py-1');
-                mainHeader.classList.remove('py-3');
-            } else {
-                mainHeader.classList.remove('shadow-md', 'py-1');
-                mainHeader.classList.add('py-3');
-            }
-        });
-
-
-        /* 7. FORM TOGGLE AND SUBMISSION HANDLER */
-        const toggleFormBtn = document.getElementById('toggleFormBtn');
-        const cancelFormBtn = document.getElementById('cancelFormBtn');
-        const formContainer = document.getElementById('formContainer');
-        const consultationForm = document.getElementById('consultationForm');
-        const formFeedback = document.getElementById('formFeedback');
-
-        // Toggle form visibility
-        toggleFormBtn.addEventListener('click', () => {
-            formContainer.classList.toggle('hidden');
-            if (!formContainer.classList.contains('hidden')) {
-                setTimeout(() => {
-                    document.getElementById('formName').focus();
-                }, 300);
-            }
-        });
-
-        // Cancel form
-        cancelFormBtn.addEventListener('click', () => {
-            formContainer.classList.add('hidden');
-            consultationForm.classList.remove('hidden');
-            formFeedback.classList.add('hidden');
-            consultationForm.reset();
-        });
-
-        // Form submission handler
-        function handleFormSubmit(event) {
-            event.preventDefault();
-            
-            // Fade out the form
-            consultationForm.style.opacity = '0';
-            setTimeout(() => {
-                consultationForm.classList.add('hidden');
-                formFeedback.classList.remove('hidden');
-                formFeedback.style.opacity = '0';
-                setTimeout(() => {
-                    formFeedback.style.transition = 'opacity 0.5s ease';
-                    formFeedback.style.opacity = '1';
-                }, 50);
-                
-                // Reset after 3 seconds
-                setTimeout(() => {
-                    formContainer.classList.add('hidden');
-                    consultationForm.classList.remove('hidden');
-                    consultationForm.style.opacity = '1';
-                    formFeedback.classList.add('hidden');
-                    consultationForm.reset();
-                }, 3000);
-            }, 300);
-        }
     </script>
-</body>
-</html>
+</body></html>
